@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pyaar Wahi - Home Maker Food Delivery | प्यार वहीं, नए अंदाज में</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2><i class="fas fa-home"></i> Pyaar Wahi</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#order" class="nav-link">Order</a></li>
+                <li class="nav-cart"><a href="#cart" class="nav-link"><i class="fas fa-shopping-bag"></i> <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">प्यार वहीं</h1>
+            <p class="hero-subtitle">नए अंदाज में<br><small>घर  का खाना • ताज़ा • गर्म • 30 मिनट में डिलीवरी</small></p>
+            <div class="hero-ctas">
+                <a href="#menu" class="cta-button primary">
+                    <i class="fas fa-utensils"></i> View Menu
+                </a>
+                <a href="#order" class="cta-button secondary">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">आज घर का खाना</h2>
+            <p class="section-subtitle">हमारी आंटी जी के हाथ का ताज़ा खाना - बिना प्रिज़र्वेटिव</p>
+            <div class="menu-grid">
+                <div class="menu-card" data-price="249" data-name="Dal Tadka Thali">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=280&fit=crop" alt="Dal Tadka Thali" loading="lazy">
+                        <div class="price-ribbon">₹249</div>
+                        <div class="category veg">Veg</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>दाल तड़का थाली</h3>
+                        <p>दाल तड़का + चावल + रोटी + सलाद + दही। मम्मी जैसा स्वाद।</p>
+                        <div class="menu-cta">
+                            <button class="add-to-cart-btn"><i class="fas fa-plus"></i> Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-price="399" data-name="Chicken Biryani">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1603372049542-9b8f6ac84669?w=400&h=280&fit=crop" alt="Chicken Biryani" loading="lazy">
+                        <div class="price-ribbon">₹399</div>
+                        <div class="category nonveg"></div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>हाउस स्पेशल बिरयानी</h3>
+                        <p>चिकन दम बिरयानी + रायता + सलाद। 1KG परफेक्ट 2 लोगों के लिए।</p>
+                        <div class="menu-cta">
+                            <button class="add-to-cart-btn"><i class="fas fa-plus"></i> Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-price="149" data-name="Rajma Chawal">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1634857643250-1e98f44c0d8f?w=400&h=280&fit=crop" alt="Rajma Chawal" loading="lazy">
+                        <div class="price-ribbon">₹149</div>
+                        <div class="category veg">Veg</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>राजमा चावल</h3>
+                        <p>घर का स्टाइल राजमा + जीरা चावल + अचार। ऑफिस लंच के लिए परफेक्ट।</p>
+                        <div class="menu-cta">
+                            <button class="add-to-cart-btn"><i class="fas fa-plus"></i> Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-price="299" data-name="Paneer Butter Masala">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=280&fit=crop" alt="Paneer Butter Masala" loading="lazy">
+                        <div class="price-ribbon">₹299</div>
+                        <div class="category veg">Veg</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>पनीर बटर मसाला</h3>
+                        <p>मलाईदार पनीर ग्रेवी + 4 नान/रोटी। पार्टी स्पेशल।</p>
+                        <div class="menu-cta">
+                            <button class="add-to-cart-btn"><i class="fas fa-plus"></i> Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-price="199" data-name="Kadhi Pakora">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1615484473889-3f6f1a4c26f2?w=400&h=280&fit=crop" alt="Kadhi Pakora" loading="lazy">
+                        <div class="price-ribbon">₹199</div>
+                        <div class="category veg">Veg</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>कढ़ी पकोड़ा</h3>
+                        <p>घर की कढ़ी + पकोड़े + चावल। बरसात का परफेक्ट खाना।</p>
+                        <div class="menu-cta">
+                            <button class="add-to-cart-btn"><i class="fas fa-plus"></i> Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-price="349" data-name="Mutton Curry">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1578288953637-84ce0e4a5625?w=400&h=280&fit=crop" alt="Mutton Curry" loading="lazy">
+                        <div class="price-ribbon">₹349</div>
+                        <div class="category nonveg"></div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>मटन करी</h3>
+                        <p>धीमी आग पर पकाई मटन + रोटी/चावल। धमाल का स्वाद।</p>
+                        <div class="menu-cta">
+                            <button class="add-to-cart-btn"><i class="fas fa-plus"></i> Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-cta-section">
+                <a href="#order" class="cta-button large primary">WhatsApp से Order करें →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" class="features">
+        <div class="container">
+            <h2 class="section-title">क्यों चुनें प्यार वहीं?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>माँ का हाथ का खाना</h3>
+                    <p>प्रोफेशनल किचन नहीं, असली घर का स्वाद। बिना MSG, प्रिज़र्वेटिव।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>गर्मागर्म डिलीवरी</h3>
+                    <p>कुकिंग के 30 मिनट के अंदर आपकी थाली तैयार। थर्मल पैकिंग।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>50+ होममेकर्स</h3>
+                    <p>आपके इलाके की आंटी जी तैयार करती हैं। लोकल फ्रेश सामान।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>हर रोज नया मेन्यू</h3>
+                    <p>सीजन के हिसाब से डिश। सब्जी के हिसाब से स्पेशल।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">हमारे ग्राहक</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"ऑफिस में अकेले रहते हैं, यहाँ से खाना खाने का मज़ा ही अलग है। घर जैसा!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&round" alt="Rahul">
+                        <div>
+                            <h4>Rahul S.</h4>
+                            <span>IT Professional</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"बच्चों को होममेड खाना खिलाने का सबसे आसान तरीका। क्वालिटी कमाल की!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&round" alt="Priya">
+                        <div>
+                            <h4>Priya M.</h4>
+                            <span>Working Mom</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title">अभी Order करें</h2>
+            <p class="section-subtitle">WhatsApp पर पिनकोड भेजें, 2 मिनट में मेन्यू + प्राइस भेज देंगे</p>
+            <div class="order-content">
+                <div class="order-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Our Areas</h3>
+                        <p>Delhi NCR • Noida • Gurgaon • Faridabad (100+ pincodes)</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <h3>Timing</h3>
+                        <p>Lunch: 11AM-3PM | Dinner: 6PM-10PM</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-rupee-sign"></i>
+                        <h3>Payment</h3>
+                        <p>COD • UPI • Card (No advance)</p>
+                    </div>
+                </div>
+                <div class="order-cta">
+                    <a href="https://wa.me/919876543210?text=Hi!%20Main%20order%20karna%20chahta%20hoon.%20Mera%20pincode%3A%20110001" class="cta-button primary large whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Order (₹50 Off First Order)
+                    </a>
+                    <p style="text-align: center; margin-top: 1rem; color: #666;">या नीचे form भरें</p>
+                    <form class="order-form">
+                        <input type="tel" placeholder="📱 Phone Number" required>
+                        <input type="text" placeholder="📍 Pincode" required>
+                        <input type="text" placeholder="🍛 What would you like to order?">
+                        <button type="submit" class="cta-button secondary">Send Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Pyaar Wahi Food Delivery. प्यार वहीं, नए अंदाज में। सभी अधिकार सुरक्षित।</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <h3>आपका Order <span id="cart-total-items">(0 items)</span></h3>
+            <div id="cart-items-list"></div>
+            <div class="cart-total">
+                <strong>Total: ₹<span id="cart-total-price">0</span></strong>
+            </div>
+            <div class="cart-actions">
+                <a href="https://wa.me/919876543210?text=Hi!%20Mera%20order%3A" id="checkout-btn" class="cta-button primary">WhatsApp Checkout</a>
+                <button id="close-cart" class="cta-button secondary">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
